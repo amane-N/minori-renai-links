@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>みのりの恋愛雑学ch｜リンク集</title>
+<meta name="description" content="みのりの恋愛雑学chのリンク集です。このページには広告（PR）を含みます。">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&display=swap" rel="stylesheet">
+<!--
+  ===== 使い方（くわしくは 使い方.md） =====
+  1. 下の <body data-first="women"> で、上に出すまとまりを選ぶ。
+       女性に向けた回 → women（電話占い絆が上）
+       男性に向けた回 → men（マッチングアプリが上）
+  2. 各案件の <div class="ad-code"> と </div> のあいだに、ASP の管理画面のリンクコード（HTTPS 対応）を
+     「そのまま」貼る。書き換えない。レントラックスの絆は「テキスト広告」のコードを使う。
+  3. リンクコードが空の案件と、案件が 1 つも無いまとまりは、自動で表示されない。
+     ページの URL の最後に #preview を付けて開くと、空の案件も枠だけ表示される（確認用）。
+-->
+<style>
+  :root {
+    --bg-top: #fcd6e4;
+    --bg-bottom: #f8bed6;
+    --accent: #e21834;
+    --accent-dark: #b8102a;
+    --ink: #3b2a31;
+    --ink-soft: #6e5862;
+    --card: #ffffff;
+    --tag-bg: #fde8f0;
+    --line: #f3c4d6;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom)) fixed;
+    color: var(--ink);
+    font-family: "M PLUS Rounded 1c", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    font-weight: 500;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 520px; margin: 0 auto; padding: 0 16px 40px; }
+
+  .pr {
+    background: var(--accent);
+    color: #fff;
+    text-align: center;
+    font-size: 13px;
+    padding: 6px 12px;
+    letter-spacing: .04em;
+  }
+
+  header { text-align: center; padding: 28px 0 8px; }
+  .icon {
+    width: 104px; height: 104px; border-radius: 50%;
+    border: 4px solid #fff;
+    box-shadow: 0 6px 18px rgba(184, 16, 42, .18);
+    display: block; margin: 0 auto 12px;
+  }
+  h1 { font-size: 24px; font-weight: 800; margin: 0; letter-spacing: .02em; }
+  h1 em { font-style: normal; color: var(--accent); }
+  .lead { margin: 6px 0 0; font-size: 14px; color: var(--ink-soft); }
+  .sns { display: flex; justify-content: center; gap: 10px; margin-top: 14px; }
+  .sns a {
+    font-size: 13px; font-weight: 800; text-decoration: none; color: var(--ink);
+    background: rgba(255,255,255,.75); border-radius: 999px; padding: 6px 14px;
+  }
+
+  main { display: flex; flex-direction: column; gap: 28px; margin-top: 24px; }
+  body[data-first="men"] #women { order: 2; }
+
+  section > h2 { font-size: 18px; font-weight: 800; margin: 0 0 2px; text-align: center; }
+  section > .sub { font-size: 13px; color: var(--ink-soft); text-align: center; margin: 0 0 14px; }
+
+  .card {
+    background: var(--card);
+    border-radius: 18px;
+    padding: 18px 18px 16px;
+    box-shadow: 0 4px 14px rgba(184, 16, 42, .10);
+    margin-bottom: 14px;
+  }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .tag {
+    font-size: 12px; font-weight: 800; color: var(--accent-dark);
+    background: var(--tag-bg); border-radius: 6px; padding: 1px 8px;
+  }
+  .tag.age { color: var(--ink-soft); background: #f2eef0; }
+  .card h3 { font-size: 17px; font-weight: 800; margin: 0 0 4px; }
+  .card p { font-size: 14px; margin: 0 0 12px; }
+  .card .note { font-size: 12px; color: var(--ink-soft); margin: 8px 0 0; }
+
+  /* ASP のリンクコードの見た目。コードの中身は書き換えない */
+  .ad-code { position: relative; text-align: center; }
+  .ad-code img[width="1"] { position: absolute; left: 0; top: 0; }
+  .ad-code a:not(:has(img:not([width="1"]))) {
+    display: block;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 800;
+    font-size: 16px;
+    text-decoration: none;
+    border-radius: 999px;
+    padding: 13px 16px;
+    box-shadow: 0 4px 0 var(--accent-dark);
+    transition: transform .08s ease, box-shadow .08s ease;
+  }
+  .ad-code a:not(:has(img:not([width="1"]))):active { transform: translateY(3px); box-shadow: 0 1px 0 var(--accent-dark); }
+  .ad-code a img:not([width="1"]) { max-width: 100%; height: auto; border-radius: 8px; }
+
+  /* リンクコードが空の案件・まとまりは出さない */
+  .card:not(:has(.ad-code a)) { display: none; }
+  section:not(:has(.ad-code a)) { display: none; }
+  /* 確認用（URL の最後に #preview） */
+  body.preview .card, body.preview section { display: block !important; }
+  body.preview .ad-code:not(:has(a))::before {
+    content: "ここにリンクコードを貼る";
+    display: block; border: 2px dashed var(--line); border-radius: 999px;
+    padding: 11px; font-size: 14px; color: var(--ink-soft);
+  }
+
+  footer { margin-top: 36px; font-size: 12px; color: var(--ink-soft); }
+  footer ul { margin: 0; padding-left: 1.2em; }
+  footer li { margin-bottom: 4px; }
+  footer .copy { text-align: center; margin-top: 16px; }
+</style>
+</head>
+
+<!-- 女性に向けた回は women、男性に向けた回は men -->
+<body data-first="women">
+
+<div class="pr">このページには広告（PR）を含みます</div>
+
+<div class="wrap">
+  <header>
+    <img class="icon" src="icon.png" alt="みのりの恋愛雑学chのアイコン" width="104" height="104">
+    <h1>みのりの<em>恋愛雑学ch</em></h1>
+    <p class="lead">脈あり・復縁の雑学を、ショート動画で届けています</p>
+    <nav class="sns">
+      <a href="https://www.youtube.com/@minori_renai" target="_blank" rel="noopener">YouTube</a>
+      <!-- TikTok のハンドルが @minori_renai でなければ直す -->
+      <a href="https://www.tiktok.com/@minori_renai" target="_blank" rel="noopener">TikTok</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== 女性に向けた回で上に出すまとまり ===== -->
+    <section id="women">
+      <h2>あの人の気持ちが気になる方へ</h2>
+      <p class="sub">ひとりで考えこんでしまうときは、話を聞いてもらうのもひとつです</p>
+
+      <!-- 電話占い「絆」（レントラックス・プロダクト 3721）。テキスト広告の HTTPS 対応コードを貼る -->
+      <div class="card">
+        <div class="tags"><span class="tag">電話占い</span><span class="tag age">20歳以上</span></div>
+        <h3>電話占い「絆」</h3>
+        <p>片思いや復縁など、身近な人には話しにくい恋の悩みを、占い師に電話で相談できるサービスです。会員登録は無料です。料金は公式サイトで確かめてください。</p>
+        <div class="ad-code"><!-- ここにレントラックスのリンクコードを貼る --></div>
+        <p class="note">20歳未満の方はご利用いただけません。</p>
+      </div>
+
+      <!-- WIPPY（A8.net）。テキストリンクのコードを貼る -->
+      <div class="card">
+        <div class="tags"><span class="tag">マッチングアプリ</span><span class="tag age">18歳以上</span></div>
+        <h3>WIPPY</h3>
+        <p>いきなり恋人探しではなく、まずは友だちから始めたい人向けのアプリです。</p>
+        <div class="ad-code"><!-- ここに A8.net のリンクコードを貼る --></div>
+        <p class="note">18歳未満の方はご利用いただけません。</p>
+      </div>
+    </section>
+
+    <!-- ===== 男性に向けた回で上に出すまとまり ===== -->
+    <section id="men">
+      <h2>出会いを増やしたい方へ</h2>
+      <p class="sub">気になる人がいない時期は、出会いの数を増やすのもひとつです</p>
+
+      <!-- バチェラーデート WEB版（A8.net）。「出会い系」と書かない。男性に「完全無料」と書かない -->
+      <div class="card">
+        <div class="tags"><span class="tag">マッチングアプリ</span><span class="tag age">18歳以上・独身の方</span></div>
+        <h3>バチェラーデート</h3>
+        <p>AI が選んだ相手とのデートを、日程と場所まで組んでくれるサービスです。やりとりの手間を減らしたい人に向いています。</p>
+        <div class="ad-code"><!-- ここに A8.net のリンクコードを貼る --></div>
+        <p class="note">18歳未満の方はご利用いただけません。</p>
+      </div>
+
+      <!-- 案件を足すときは、上の <div class="card"> から </div> までを写して書き換える -->
+    </section>
+
+  </main>
+
+  <footer>
+    <ul>
+      <li>このページのリンクから登録や購入があると、このチャンネルに紹介料が入ることがあります。</li>
+      <li>マッチングアプリは18歳未満の方はご利用いただけません。電話占いは20歳以上の方が対象です。</li>
+      <li>動画で紹介している内容は、研究や調査で言われていることの紹介で、結果を約束するものではありません。</li>
+    </ul>
+    <p class="copy">© みのりの恋愛雑学ch</p>
+  </footer>
+</div>
+
+<script>
+  if (location.hash === "#preview") document.body.classList.add("preview");
+</script>
+</body>
+</html>
