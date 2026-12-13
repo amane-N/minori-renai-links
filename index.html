@@ -73,6 +73,8 @@
 
   main { display: flex; flex-direction: column; gap: 28px; margin-top: 24px; }
   body[data-first="men"] #women { order: 2; }
+  /* #for-men で開いたとき（恋の伏線のチャンネルから）は、電話占いの欄を出さない。占いの利用者は 8〜9 割が女性（方針.md の「占いの扱い」） */
+  body.for-men #women { display: none; }
 
   section > h2 { font-size: 18px; font-weight: 800; margin: 0 0 2px; text-align: center; }
   section > .sub { font-size: 13px; color: var(--ink-soft); text-align: center; margin: 0 0 14px; }
@@ -172,6 +174,13 @@
         <p class="note">20歳未満の方はご利用いただけません。</p>
       </div>
 
+    </section>
+
+    <!-- ===== 男性に向けた回で上に出すまとまり ===== -->
+    <section id="men">
+      <h2>出会いを増やしたい方へ</h2>
+      <p class="sub">気になる人がいない時期は、出会いの数を増やすのもひとつです</p>
+
       <!-- WIPPY（A8.net）。テキストリンクのコードを貼る -->
       <div class="card">
         <div class="tags"><span class="tag">マッチングアプリ</span><span class="tag age">18歳以上</span></div>
@@ -181,12 +190,6 @@
 <img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGWQA+4M3ZBU+5PVE+5YJRM" alt=""></div>
         <p class="note">18歳未満の方はご利用いただけません。</p>
       </div>
-    </section>
-
-    <!-- ===== 男性に向けた回で上に出すまとまり ===== -->
-    <section id="men">
-      <h2>出会いを増やしたい方へ</h2>
-      <p class="sub">気になる人がいない時期は、出会いの数を増やすのもひとつです</p>
 
       <!-- バチェラーデート WEB版（A8.net）。「出会い系」と書かない。男性に「完全無料」と書かない -->
       <div class="card">
@@ -216,7 +219,7 @@
   if (location.hash === "#preview") document.body.classList.add("preview");
   // URL の最後が #for-men なら男性向け（出会い）を上に、#for-women なら女性向け（相談）を上に出す（2026-12-13）。恋の伏線のチャンネルは #for-men で開く。
   // #men・#women は要素の id と同じでページが飛び、先頭の「広告（PR）」が隠れるので使わない
-  if (location.hash === "#for-men" || location.hash === "#for-women") document.body.dataset.first = location.hash.slice(5);
+  if (location.hash === "#for-men" || location.hash === "#for-women") { document.body.dataset.first = location.hash.slice(5); if (location.hash === "#for-men") document.body.classList.add("for-men"); }
 </script>
 </body>
 </html>
