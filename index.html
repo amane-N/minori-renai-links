@@ -15,6 +15,7 @@
   1. 下の <body data-first="women"> で、上に出すまとまりを選ぶ。
        女性に向けた回 → women（電話占い絆が上）
        男性に向けた回 → men（マッチングアプリが上）
+     URL の最後に #for-men / #for-women を付けると、ここの設定より優先される（恋の伏線のチャンネルのリンクは #for-men）
   2. 各案件の <div class="ad-code"> と </div> のあいだに、ASP の管理画面のリンクコード（HTTPS 対応）を
      「そのまま」貼る。書き換えない。レントラックスの絆は「テキスト広告」のコードを使う。
   3. リンクコードが空の案件と、案件が 1 つも無いまとまりは、自動で表示されない。
@@ -213,6 +214,9 @@
 
 <script>
   if (location.hash === "#preview") document.body.classList.add("preview");
+  // URL の最後が #for-men なら男性向け（出会い）を上に、#for-women なら女性向け（相談）を上に出す（2026-12-13）。恋の伏線のチャンネルは #for-men で開く。
+  // #men・#women は要素の id と同じでページが飛び、先頭の「広告（PR）」が隠れるので使わない
+  if (location.hash === "#for-men" || location.hash === "#for-women") document.body.dataset.first = location.hash.slice(5);
 </script>
 </body>
 </html>
